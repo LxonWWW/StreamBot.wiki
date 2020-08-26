@@ -2,6 +2,8 @@
 
 Streambot.py is a simple discord bot, that notifies members in a channel if someone with a specific role is streaming.
 
+**IMPORTANT: Your streaming platform account have to be linked to your discord account!**
+
 ## Setting up StreamBot.py
 
 1. Install Python [(Click here)](https://wiki.python.org/moin/BeginnersGuide/Download)
