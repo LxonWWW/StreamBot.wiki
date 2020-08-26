@@ -12,7 +12,7 @@ Streambot.py is a simple discord bot, that notifies members in a channel when so
 
 3. Download [bot.py](https://github.com/LxonWWW/StreamBot/blob/master/bot.py)
 
-4. Create a discord application here [here](https://discord.com/developers/applications):
+4. Create a discord application [here](https://discord.com/developers/applications):
 
 ![](https://cdn.discordapp.com/attachments/444556540750331908/748210841882460220/unknown.png)
 
