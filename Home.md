@@ -1,55 +1,38 @@
 # StreamBot.py
 
-Streambot.py is a simple discord bot, that notifies members in a channel when someone with a specific role is streaming.
+StreamBot.py is a very simple discord bot, that notifies members in a specified channel when someone with a specific role is streaming on Twitch or YouTube.
 
-**The streamers on your server must have their streaming platform accounts linked to their discord accounts!**
+**The streamers on your server must have their streaming platform accounts linked to their Discord accounts!**
 
 ## Setting up StreamBot.py
 
-1. Install Python [(Click here)](https://wiki.python.org/moin/BeginnersGuide/Download)
+1. Install Python [(Click here)](https://wiki.python.org/moin/BeginnersGuide/Download).
 
-2. Install Discord.py [(Click here)](https://discordpy.readthedocs.io/en/latest/intro.html)
+2. Install Discord.py [(Click here)](https://discordpy.readthedocs.io/en/latest/intro.html).
 
-3. Download [bot.py](https://github.com/LxonWWW/StreamBot/blob/master/bot.py)
+3. Download [bot.py](https://github.com/LxonWWW/StreamBot/blob/master/bot.py).
 
-4. Create a discord application [here](https://discord.com/developers/applications):
+4. Create a discord application [here](https://discord.com/developers/applications).
 
-![](https://cdn.discordapp.com/attachments/444556540750331908/748210841882460220/unknown.png)
+5. On the application dashboard create a bot.
 
-5. On the application dashboard create a bot:
+6. Open "bot.py" with a suitable editor or IDE, I'm personally using [Atom](https://atom.io/).
 
-![](https://cdn.discordapp.com/attachments/444556540750331908/748211134640947311/unknown.png)
+7. Then go to the last line of the file and replace 'ENTER YOU TOKE HERE' with the bot's token from Discord's application dashboard.
 
-6. Open the file with a suitable editor or IDE, im personally using [Atom](https://atom.io/)
+8. Enable developer mode in Discord's settings.
 
-7. Then go to the end of the file and insert the bot's token, it should look like this:
+9. Create a streaming role and copy the id of your streaming role by right clicking.
 
-![](https://cdn.discordapp.com/attachments/444556540750331908/748210515288916099/unknown.png)
+10. Insert the streaming role id at line 10. Replace 'YOUR_STREAMER_ROLE_ID' with your streaming role id.
 
-![](https://cdn.discordapp.com/attachments/444556540750331908/748210117807308921/unknown.png)
+11. Copy the id of your streaming announcements channel by right clicking.
 
-8. Enable developer mode in discord:
+12. Insert the streaming announcement channel id at line 11. Replace 'YOUR_STREAM_ANNOUNCEMENT_CHANNEL_ID' with your streaming announcements channel id.
 
-![](https://cdn.discordapp.com/attachments/444556540750331908/748209730433974292/unknown.png)
+13. Now save the file an you're good to go.
 
-9. Create a streaming role and copy the id of your streaming role by right clicking:
+## Starting your StreamBot
 
-![](https://cdn.discordapp.com/attachments/444556540750331908/748211878072942723/unknown.png)
-
-10. And insert the streaming role id at line 10:
-
-![](https://cdn.discordapp.com/attachments/444556540750331908/748213019426947123/unknown.png)
-
-11. Copy your the id of your streaming announcement's channel by right clicking:
-
-![](https://cdn.discordapp.com/attachments/444556540750331908/748211567769681981/unknown.png)
-
-12. And insert the streaming announcement channel id at line 11
-
-![](https://cdn.discordapp.com/attachments/444556540750331908/748213095154843728/unknown.png)
-
-13. Save the file
-
-## Starting your StreamingBot.py
-
-`python3 your/directory/bot.py`
+The bot can be started with the following command, please replace the leading slashes with the path to your "bot.py" file.
+`python3 path/to/your/directory/bot.py`
